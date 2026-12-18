@@ -5,7 +5,7 @@
 
 [![Python](https://img.shields.io/badge/Python-3.10+-blue.svg)](https://www.python.org/)
 [![FastMCP](https://img.shields.io/badge/FastMCP-3.4+-green.svg)](https://gofastmcp.com)
-[![License](https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightblue.svg)](LICENSE)
+[![License](https://img.shields.io/badge/License-AGPL%20v3-blue.svg)](LICENSE)
 [![Tools](https://img.shields.io/badge/Tools-97-orange.svg)]()
 
 **[English](#english)** | **[简体中文](#简体中文)**
@@ -638,10 +638,10 @@ ATTACK_ENABLED=true  ──→ 🔴 攻击工具    (需二次开关)
 
 ## License / 许可证
 
-本项目采用 [CC BY-NC 4.0](LICENSE)（Creative Commons 署名-非商业性使用 4.0 国际）协议开源：
+本项目采用 [AGPL-3.0](LICENSE)（GNU Affero General Public License v3.0）协议开源：
 
-- ✅ 可以自由查看、学习、修改和分发
-- ❌ **禁止任何商业用途**
+- ✅ 可以自由查看、学习、修改和分发（包括商业用途）
+- ⚠️ 通过网络提供服务或分发修改版本时，必须以 AGPL-3.0 向用户或公众提供完整源代码
 - 📝 二次分发或改编时，须保留原作者署名及本许可证声明
 
 ---
@@ -1273,8 +1273,8 @@ This tool is intended solely for authorized security testing, education/research
 
 ## License
 
-This project is open-sourced under [CC BY-NC 4.0](LICENSE) (Creative Commons Attribution-NonCommercial 4.0 International):
+This project is open-sourced under [AGPL-3.0](LICENSE) (GNU Affero General Public License v3.0):
 
-- ✅ Free to view, learn, modify, and share
-- ❌ **No commercial use of any kind**
+- ✅ Free to view, learn, modify, and share (including commercial use)
+- ⚠️ When providing network-based services or distributing modified versions, you must offer the complete source code under AGPL-3.0
 - 📝 Redistribution or adaptation must retain the original attribution and this license notice
